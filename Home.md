@@ -25,7 +25,7 @@ Image representing the promotional activity.
 
 Type of promotion offered by the competitor.
 
-###Average Price (Indicator Type)
+###[Average Price (Indicator Type)](#average-price-(indicator-type))
 An indicator of the average price of specified products in specified geography and restaurant types. 
 
 ###Be Our Guest
